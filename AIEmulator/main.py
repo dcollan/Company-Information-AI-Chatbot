@@ -28,7 +28,7 @@ agent = create_sql_agent(
 
 # Setup Streamlit UI
 st.title("💬 Company Information Chatbot")
-st.write("Ask questions about the company.")
+st.write("Ask any question about the company (E.G. - 'How many employees are in this company' or 'What are the names of the employees here?'")
 
 # Initialize session state for storing results
 if 'result' not in st.session_state:
